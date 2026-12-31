@@ -1,9 +1,14 @@
-# AI Customer Support Agent
+# AI Customer Support Agent 
 
-**An AI support agent that can actually refund and cancel orders, safely.**
-The AI decides what the customer wants. The code decides what is allowed.
+**Multi-agent workflow that safely resolves refunds & requests**
 
-Built with LangGraph, Gemini, FastAPI, PostgreSQL and Streamlit. Deployed to Google Cloud Run with CI/CD.
+Most support bots either only answer FAQs or call backend actions directly, leaving them vulnerable to manipulation. AssistIQ lets the AI resolve requests like refunds itself, but **every action goes through checks the AI cannot get around.**
+
+- **Unbypassable guardrails:** Every action passes **ownership checks, policy rules in code, customer confirmation, and staff approval**
+- Powered by a **multi-agentic workflow** combining **DL/ML** models for intent handling and request resolution
+- **Production deployment on GCP** with end-to-end **MLOps** pipelines
+
+**Stack:** Multi-Agentic Workflow · ML/DL · MLOps · GCP (Production Deployment) with CICD.
 
 ---
 
